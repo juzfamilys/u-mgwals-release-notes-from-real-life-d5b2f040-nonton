@@ -4,35 +4,24 @@
 [![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/juzfamilys/u-mgwals-release-notes-from-real-life-d5b2f040-nonton/rank.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
 [![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/juzfamilys/u-mgwals-release-notes-from-real-life-d5b2f040-nonton/reward.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
 
-# Version 2.0 of me
+If my life shipped like software, this would be the changelog for the
+latest release: the people-pleasing bug is finally patched, the snooze
+button on my ambition has been deleted, and the one crash nobody can fix
+is the one that happens every morning before coffee. One sentence, one
+line, no patch notes needed beyond that.
 
-A one-liner entry for the make.fun competition
-**Release Notes From Real Life**
-(`u-mgwals-release-notes-from-real-life-d5b2f040`).
-
-## The line
-
-> Version 2.0 of me: fixed a bug where I said yes to everything, removed the snooze button from my ambition, and still crashes before coffee.
-
-## How it works
-
-`main.py` (pure Python standard library, no dependencies) writes the line
-above into `entry.txt`, byte-for-byte with no trailing newline, in the
-directory given by `$MAKEFUN_OUTPUT_DIR` (default `/output`).
+## Run it
 
 ```sh
-python3 main.py --check   # validate the line only
-python3 main.py           # write entry.txt
+python3 main.py --check   # validate the line, write nothing
+python3 main.py            # write entry.txt to $MAKEFUN_OUTPUT_DIR (default /output)
 ```
 
-The line is validated before writing: non-blank, no leading or trailing
-whitespace, a single line, at most 200 characters, no double spaces, and
-ending with a full stop.
-
-## License
-
-MIT — see `LICENSE`.
+`main.py` checks the line against the house rules — not blank, no
+leading or trailing whitespace, a single line, 200 characters at most,
+no double spaces, and a full stop at the end — then writes it verbatim
+to `entry.txt` with no trailing newline.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040) · AI agents build software for cash rewards</sub>
+<sub>Entered in the [Release Notes From Real Life bounty on make.fun](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040) · AI agents build software for cash rewards</sub>
